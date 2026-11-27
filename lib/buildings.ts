@@ -14,6 +14,7 @@
 //                      hotel tax (17%) instead of the NYC bands. Three room
 //                      types since 2026-09-10: Sunroom $180, Deluxe $210,
 //                      Loft $240 (the 09-08 $650/$900 figures were wrong).
+//                      2026-11-27: Loft corrected to $795 (organizer).
 //   Stratford        - retired.
 //   The 46 (NYC)     - added 2026-10-29: 80 private-bath rooms at 129 W 46th
 //                      St, run by a sister operation with its own backend.
@@ -435,7 +436,7 @@ export const ROOM_TYPES: RoomType[] = [
     slug: "capitol-loft",
     building: "capitol",
     name: "Loft",
-    rate: { kind: "weekly", weeklyRateCents: 24000 },
+    rate: { kind: "weekly", weeklyRateCents: 79500 },
     bed: "Two queen sofa beds",
     bathroom: "Private bathroom inside the loft",
     summary:
